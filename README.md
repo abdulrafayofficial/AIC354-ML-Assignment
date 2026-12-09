@@ -16,13 +16,6 @@ This repository contains my Machine Learning Assignment 3 on Clustering and Arti
 - **Backpropagation:** sends the error backward to find the gradient of each weight.
 - **Gradient descent:** updates the weights to reduce the loss.
  
-## Diagrams
-![K-Means](images/kmeans.png)
-![Elbow Method](images/elbow.png)
-![DBSCAN](images/dbscan.png)
-![Dendrogram](images/dendro.png)
-![Neural Network](images/ann.png)
-![Training Cycle](images/flow.png)
  
 ## Files
 - Assignment3.pdf – the completed assignment
